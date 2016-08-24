@@ -9,3 +9,6 @@ First create a HTML5 Application in SAP HANA Cloud Platform Cockpit. In this cas
 ![New Application](http://www.in-con.de/sapmentors/sitreg/sitregParticipant002.jpg)
 
 ![Create Application](http://www.in-con.de/sapmentors/sitreg/sitregParticipant003.jpg)
+
+In this case we don't want to use the repository of SAP HCP but the repository of Github. So goto Github, open Project sapmentors/SITregParticipants and copy the Clone URL.
+
